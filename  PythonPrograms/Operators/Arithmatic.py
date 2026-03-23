@@ -1,0 +1,7 @@
+x, y=map(int , input("Enter Elements : ").split())
+print("+",x+y)
+print("-",x-y)
+print("*",x*y)
+print("/",x/y)
+print("//",x//y)
+print("**",x**y)
